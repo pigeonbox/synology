@@ -12,7 +12,7 @@ PigeonBox（文件快递柜，匿名口令分享文本/文件）的 **群晖 Syn
 - JWT 密钥首启自动生成并持久化到数据目录，重启/升级不丢
 - **卸载保留数据**（SQLite + 上传文件 + 密钥都在你指定的数据目录）
 - 升级套件自动对齐镜像版本（`.env` 的 `PB_IMAGE_TAG` 随包刷新）
-- 设备直传：server 镜像自 1.21.0 起随包 p2pc，SPK compose 部署即具设备直传能力；admin「系统配置→P2P」分区热启停联邦与设备直传
+- 设备直传：server 镜像自 3.0.0 起不再随包 `p2pc`，compose 形态不含内置设备直传（设备间直传请使用独立应用 [PigeonBeam](https://github.com/pigeonbox/p2p)；联邦路由可在管理台「系统配置→P2P」热启停）
 
 > 系统要求：**DSM 7.2+**，且套件中心已安装 **Container Manager**（24.0.2+，编排依赖 `docker compose` v2 子命令）。DSM 7.0/7.1（Docker 套件时代）暂不支持。
 
